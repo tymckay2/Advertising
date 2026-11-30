@@ -15,9 +15,23 @@
 
 _Edit or replace with your real brand blocks. A starter template lives at `skills/<this-repo's-api>-external-api/prompting/brand-voice-starter.md` (e.g. `skills/arcads-external-api/...` in the Arcads repo, `skills/kie-external-api/...` in the KIE repo)._
 
-- **Tone:**
-- **Audience:**
-- **Words to use / avoid:**
+- **Name:** Comarco Products (https://comarco.net/), Palatka, FL. Family-run co-packer since 1978.
+- **One-liner:** Co-packing and private-label frozen appetizers and snacks that are breaded, par-fried, IQF and ready for your menu or shelf.
+- **Product line:** breaded eggplant (the flagship: "the leader in breaded eggplant"), cheese curds, mozzarella sticks, ravioli, mushrooms, onion petals, zucchini, jalapeño poppers, brownie bites, cookie bites.
+- **Proof points (from the site, OK to use):** since 1978; SQF-inspected, FDA-compliant plant; USDA EST #17555; IQF freezers and par-fry capability; nationwide logistics; honest pricing; long customer retention; "top notch customer service."
+- **Tone:** warm, confident, family-business honesty, appetite-first. Let the food sell itself, and the B2B message comes in at the end. Site phrases to echo: "Your success is our success," "Let's build something remarkable together."
+- **Audience:** buyers at commercial food companies, such as category managers, culinary/R&D and procurement at grocery chains (e.g. Publix) and restaurant/QSR chains (e.g. Papa John's). They're judging whether the product will sell to *their* customers, so show crave-worthy food and real people enjoying it.
+- **Objection to address:** "Can a co-packer deliver consistent quality, food safety and supply at scale?" Answer with the proof points above.
+- **Words to use:** golden, crispy, hand-breaded, fresh-frozen, menu-ready, private label, your brand, partner, consistent, since 1978.
+- **Words to avoid:** cheap, generic, processed; any health claims or unverified stats.
+- **HARD RULE — no third-party branding:** never show or name Publix, Papa John's or any other real brand's logo, packaging, uniforms or store in generated creative. Use them only for targeting. Show generic or unbranded settings (a deli counter, a pizzeria, a family kitchen, a game-day couch).
+
+### Creative direction
+- **Goal:** glamorize the food (hero close-ups: cheese pull, crunch, steam, sauce dip, slow-motion breading crumbs) and show people eating and enjoying it.
+- **Channels → formats:** TikTok, Instagram Reels and YouTube Shorts: **9:16**, 8–15s, hook in the first 1–2s. Instagram feed: **4:5 / 1:1** stills. YouTube in-stream: **16:9**, 15–30s.
+- **Go-to models:** Seedance 2.0 `product-hero` and `premium-reveal` formulas for food glamour; Seedance UGC or Veo 3.1 for people eating; Kling 3.0 for b-roll (fryer, packing line, freezer); Nano Banana 2 for stills and start frames.
+- **Ad structure:** (1) appetite hook, a food glamour close-up → (2) people enjoying it (family, friends, restaurant diners) → (3) B2B turn: "Your brand. Our kitchen. Since 1978." plus proof points → (4) CTA: "Partner with Comarco" / comarco.net. Text and captions are added in post (models are told no on-screen text).
+- **Food realism:** real textures, uneven golden breading, visible crumbs, natural steam, appetizing warm lighting. Avoid plastic-looking CGI food.
 
 ## Reference images
 
@@ -167,3 +181,7 @@ These are confirmed behaviors of the Arcads external API.
 
 - Every agent session that generates assets should create (or reuse) a folder named **"Arcads API - YYYY-MM-DD"** with a matching project inside it, then assign all generated assets to that project.
 - API calls: `POST /v1/folders`, `POST /v1/projects`, `POST /v1/assets/add-to-project`. Check `GET /v1/products/{productId}/folders` first to avoid duplicates.
+
+## Changelog
+
+- **2026-11-30** — Decision: brand set to Comarco Products (food co-packer). What changed: filled in the Brand section, creative direction, channel formats and the no-third-party-branding rule. Why: first-time setup. The target is commercial food buyers via TikTok, Instagram and YouTube.
