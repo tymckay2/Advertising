@@ -4,7 +4,7 @@
 .env
 .env.*
 !.env.example
-MASTER_CONTEXT.md
+# MASTER_CONTEXT.md  (tracked in this private copy so it survives cloud sessions)
 .claude/skills/
 .claude/worktrees/
 .claude/settings.local.json
