@@ -231,3 +231,69 @@ Description: Since 1978, Comarco Products has co-packed and private-labeled froz
 3. **Written OK** to use their product photos and logo in ads, if you're running these for them.
 4. Any **real stats** they're happy to share (pounds per year, years with key customers, number of SKUs). Never make up numbers.
 5. Where leads should go: website contact form, phone, or a dedicated landing page / email.
+
+---
+
+## 8. AI actor scripts (Arcads "pick an actor + write a script" flow)
+
+How to use: in Arcads, choose the **actor**, paste **only the script text** into the script box (no stage directions), and attach the listed **food photos** to the product/b-roll. Pacing is about 2.5 words per second. All claims come from comarco.net.
+
+### Script A — "The Chef" (restaurant & QSR buyers) · ~30s
+- **Actor:** man or woman, 35–55, chef coat or apron, commercial-kitchen background, warm and confident
+- **Food to include:** Breaded Eggplant (`01-breaded-eggplant-cropped.png`), Mozzarella Sticks (`02`)
+```
+I've run kitchens for twenty years, and here's the truth about appetizers.
+Your guests remember the crunch.
+Golden breaded eggplant. Mozzarella sticks with that perfect cheese pull.
+But making them in-house, every shift, the same way? That's tough.
+Comarco Products makes them for you. Family-owned since 1978, and honestly the leader in breaded eggplant.
+Fully cooked, flash frozen, menu-ready.
+Your menu. Our kitchen. Check out comarco dot net.
+```
+
+### Script B — "The Frozen Aisle" (grocery private label) · ~30s
+- **Actor:** woman or man, 30–45, business-casual, bright modern office or kitchen, upbeat
+- **Food to include:** Mozzarella Sticks (`02`), Onion Petals (`03`), Jalapeño Poppers (`04`)
+```
+If you're building a private label frozen appetizer line, this is for you.
+Mozzarella sticks. Crispy onion petals. Jalapeño poppers, cream cheese or cheddar.
+All with your brand on the box.
+Comarco Products has been co-packing since 1978.
+SQF-inspected, FDA-compliant, with IQF freezing and nationwide logistics.
+And they're known for honest pricing and customer service that actually calls you back.
+Your brand. Our kitchen. Visit comarco dot net.
+```
+
+### Script C — "The Pizzeria Owner" (pizza & casual dining chains) · ~25s
+- **Actor:** man or woman, 30–50, casual pizzeria setting, friendly and down-to-earth
+- **Food to include:** Mozzarella Sticks (`02`), Breaded Ravioli (`08`), Brownie Bites (`09`)
+```
+Want a bigger ticket on every order? Add sides people can't resist.
+Mozzarella sticks with marinara. Toasted breaded ravioli.
+And for dessert, warm brownie bites.
+Comarco Products makes all of it, ready to fry and serve.
+Consistent every time, shipped nationwide.
+Let's build something remarkable together. comarco dot net.
+```
+
+### Script D — "First Bite" (short UGC taste test for TikTok/Reels) · ~15s
+- **Actor:** 20s–30s, casual clothes, at a kitchen counter or restaurant booth, natural and excited
+- **Food to include:** Cheese Curds (`05`), Jalapeño Poppers (`04`)
+```
+Okay, I need to talk about these.
+Fried cheese curds. Crispy outside, melty inside.
+And these jalapeño poppers? Stuffed with cream cheese.
+Restaurants, if these aren't on your menu yet, you're missing out.
+```
+
+### Script E — "Sweet Add-On" (dessert upsell) · ~15s
+- **Actor:** 25–45, warm bakery-style or restaurant setting, playful
+- **Food to include:** Brownie Bites (`09`), Cookie Bites (`10`)
+```
+Everyone saves room for dessert when it's this easy.
+Crunchy brownie bites. Golden cookie bites.
+Ready to fry, ready to sell.
+From Comarco Products, co-packing since 1978. comarco dot net.
+```
+
+**Tips:** test 2–3 different actors per script, since the actor matters as much as the words. Swap in the alternative opening lines from Ad 4. Add the end card from section 4 to every version.
