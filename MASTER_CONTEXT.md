@@ -185,3 +185,4 @@ These are confirmed behaviors of the Arcads external API.
 ## Changelog
 
 - **2026-11-30** — Decision: brand set to Comarco Products (food co-packer). What changed: filled in the Brand section, creative direction, channel formats and the no-third-party-branding rule. Why: first-time setup. The target is commercial food buyers via TikTok, Instagram and YouTube.
+- **2026-12-01** — Decision: the user is on a non-Pro Arcads plan (no API), so they'll generate manually in the Arcads web app. What changed: added `campaigns/comarco-arcads-kit/` (KIT.md with a product profile, 5 video prompts, 3 still prompts, an actor script and captions, plus the logo and 11 product/plant photos from comarco.net). Why: paste-ready materials for the web app.
