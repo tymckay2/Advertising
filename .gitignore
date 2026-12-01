@@ -28,3 +28,6 @@ scripts/generate-thumbnails.sh
 scripts/generate-thumbnails-*.sh
 scripts/generate-ab-variants*.sh
 scripts/regen-*.sh
+
+# Download bundles (duplicates of the committed kit folders)
+campaigns/*.zip
